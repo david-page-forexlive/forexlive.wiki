@@ -1,0 +1,1 @@
+Welcome to the forexlive the idea is to breakdown conventional forex trading and move away to a brand new platform were traders do not pay a percentage to banks and brokers in fee but deal direct with bitcoin and currency of the world. 
